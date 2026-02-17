@@ -1,7 +1,6 @@
 "use server";
 
 import { delay } from "@/utils/delay";
-import { error } from "console";
 import { revalidatePath } from "next/cache";
 
 export async function createReviewAction(_: any, formData: FormData) {
